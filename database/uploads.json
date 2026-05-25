@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1779714898651,
+    "perfume": "Scandal",
+    "descricao": "Tamanho medio e tampa diferenciada",
+    "quantidade": 1,
+    "imagem": "/uploads/1779714898642-frasco.jpg",
+    "desconto": "5% OFF"
+  },
+  {
+    "id": 1779714923479,
+    "perfume": "Natura",
+    "descricao": "Cores diferenciadas e tamanho pequeno",
+    "quantidade": 4,
+    "imagem": "/uploads/1779714923471-perfumes.jpg",
+    "desconto": "20% OFF"
+  },
+  {
+    "id": 1779714982980,
+    "perfume": "Dior",
+    "descricao": "kkk",
+    "quantidade": 1,
+    "imagem": "/uploads/1779714982969-frascovazio.jpg",
+    "desconto": "5% OFF"
+  }
+]
